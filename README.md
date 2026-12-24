@@ -8,7 +8,7 @@
 
 ---
 
-<img src="ivantill (2).png" width="800" align="left">
+<img src="miku.png" width="800" align="left">
 
 **Angel or Qngel***  
 he/him ALT ACC 🛡️  
@@ -27,7 +27,7 @@ he/him ALT ACC 🛡️
 
 </td>
 <td valign="middle" width="800">
-<img src="ALNST IVAN.png" width="800">
+<img src="hehemik.png" width="800">
 </td>
 </tr>
 </table>
