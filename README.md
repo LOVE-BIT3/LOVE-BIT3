@@ -12,6 +12,7 @@
 
 **Angel or Qngel***  
 he/him ALT ACC .  
+FOLLOW DARKQNGELZ.
   Spam + Following 
 [♡](https://github.com/darkqngelz) 🕸️ [♡.](https://github.com/darkqngelz)  
 
