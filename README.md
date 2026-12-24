@@ -2,13 +2,13 @@
 
 <table>
 <tr>
-<td valign="top" width="350">
+<td valign="top" width="800">
 
 `. co / obliteration`
 
 ---
 
-<img src="ivantill (2).png" width="90" align="left">
+<img src="ivantill (2).png" width="800" align="left">
 
 **Angel or Qngel***  
 he/him ALT ACC 🛡️  
@@ -26,8 +26,8 @@ he/him ALT ACC 🛡️
 *take my whole life too . . .*
 
 </td>
-<td valign="middle" width="230">
-<img src="ALNST IVAN.png" width="220">
+<td valign="middle" width="800">
+<img src="ALNST IVAN.png" width="800">
 </td>
 </tr>
 </table>
