@@ -8,7 +8,7 @@
 
 ---
 
-<img src="YOUR_SMALL_ICON_URL" width="90" align="left">
+<img src="ALNST IVAN.png" width="90" align="left">
 
 **Angel or Qngel***  
 he/him ALT ACC 🛡️  
