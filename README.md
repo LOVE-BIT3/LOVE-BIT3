@@ -25,7 +25,7 @@ Follow darkqngelz
 <br>
 
 *take my whole life too . . .*
-
+![Profile view counter](https://komarev.com/ghpvc/?username=darkqngelz)
 </td>
 <td valign="middle" width="800">
 <img src="hehemik.png" width="800">
