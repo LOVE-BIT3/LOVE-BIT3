@@ -2,13 +2,13 @@
 
 <table>
 <tr>
-<td valign="top" width="800">
+<td valign="top" width="500">
 
 `. co / obliteration`
 
 ---
 
-<img src="miku.png" width="800" align="left">
+<img src="miku.png" width="500" align="left">
 
 **Angel or Qngel***  
 he/him ALT ACC .  
