@@ -21,7 +21,7 @@ Follow darkqngelz
 ---
 
 <<  𝚂𝚙𝚊𝚖 𝚏𝚘𝚕𝚕𝚘𝚠𝚒𝚗𝚐 . 𝙵𝚘𝚕𝚕𝚘𝚠 𝚖𝚢 𝚖𝚊𝚒𝚗 𝚊𝚌𝚌
-700+ followers maybe?
+
 <br>
 
 *take my whole life too . . .*
