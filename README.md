@@ -8,7 +8,7 @@
 
 ---
 
-<img src="miku.png" width="500" align="left">
+<img src="mizisua.png" width="500" align="left">
 
 **Angel or Qngel***  
 he/him ALT ACC .  
@@ -28,7 +28,7 @@ Follow darkqngelz
 ![Profile view counter](https://komarev.com/ghpvc/?username=darkqngelz)
 </td>
 <td valign="middle" width="500">
-<img src="rotten miku.png" width="500">
+<img src="chibi mizisua.png" width="500">
 </td>
 </tr>
 </table>
