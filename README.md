@@ -23,7 +23,7 @@ darkqngelz !!
 
 <br>
 
-*take my whole life too . . .*
+*12/30/2026 . . .*
 ![Profile view counter](https://komarev.com/ghpvc/?username=darkqngelz)
 </td>
 <td valign="middle" width="500">
